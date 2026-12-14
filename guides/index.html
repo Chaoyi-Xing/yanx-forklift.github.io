@@ -774,65 +774,99 @@
 
       <div class="outer">
         <section id="main"><style>
-  .yx-guides-wrap { max-width: 1160px; margin: 0 auto; padding: 36px 20px 80px; }
-  .yx-breadcrumb { font-size: 14px; color: #666; margin-bottom: 18px; }
+  .yx-guides-wrap { max-width: 1180px; margin: 0 auto; padding: 36px 20px 88px; }
+  .yx-breadcrumb { font-size: 14px; color: #666; margin-bottom: 20px; }
   .yx-breadcrumb a { color: #666; text-decoration: none; }
   .yx-breadcrumb a:hover { color: #cc0000; }
-  .yx-guides-hero { margin-bottom: 36px; border-bottom: 1px solid #eaeaea; padding-bottom: 24px; }
-  .yx-guides-hero h1 { font-size: 34px; font-weight: 800; color: #111; margin: 0 0 10px; line-height: 1.25; }
-  .yx-guides-hero p { font-size: 17px; color: #555; max-width: 780px; line-height: 1.65; margin: 0; }
-  .yx-guides-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(310px, 1fr)); gap: 24px; }
-  .yx-guide-card { background: #fff; border: 1px solid #e6e6e6; border-radius: 10px; padding: 24px; display: flex; flex-direction: column; justify-content: space-between; transition: box-shadow .2s, border-color .2s; text-decoration: none; color: inherit; }
-  .yx-guide-card:hover { border-color: #cc0000; box-shadow: 0 8px 24px rgba(0,0,0,0.07); }
-  .yx-guide-meta { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; color: #cc0000; margin-bottom: 10px; }
-  .yx-guide-card h2 { font-size: 20px; font-weight: 700; color: #111; margin: 0 0 10px; line-height: 1.35; }
-  .yx-guide-card p { font-size: 15px; color: #555; line-height: 1.6; margin: 0 0 16px; }
-  .yx-guide-link { font-size: 14px; font-weight: 700; color: #cc0000; }
+  .yx-guides-hero { text-align: center; max-width: 820px; margin: 0 auto 48px; }
+  .yx-guides-hero h1 { font-size: 40px; font-weight: 800; color: #111; margin: 0 0 14px; line-height: 1.2; letter-spacing: -0.5px; }
+  .yx-guides-hero p { font-size: 18px; color: #555; line-height: 1.65; margin: 0; }
+  .yx-guides-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(330px, 1fr)); gap: 28px; }
+  .yx-guide-card { background: #fff; border: 1px solid #e8e8e8; border-radius: 12px; overflow: hidden; display: flex; flex-direction: column; text-decoration: none; color: inherit; transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease; }
+  .yx-guide-card:hover { transform: translateY(-4px); border-color: #cc0000; box-shadow: 0 14px 32px rgba(0,0,0,0.09); }
+  .yx-guide-img-box { width: 100%; aspect-ratio: 16 / 10; background: #f4f5f7; overflow: hidden; position: relative; }
+  .yx-guide-img-box img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .35s ease; }
+  .yx-guide-card:hover .yx-guide-img-box img { transform: scale(1.04); }
+  .yx-guide-content { padding: 22px 24px 24px; display: flex; flex-direction: column; flex: 1; }
+  .yx-guide-meta-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 12px; }
+  .yx-guide-tag { display: inline-block; padding: 4px 10px; border-radius: 4px; background: #fff1f1; color: #cc0000; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; }
+  .yx-guide-time { font-size: 13px; color: #777; font-weight: 500; }
+  .yx-guide-content h2 { font-size: 20px; font-weight: 700; color: #111; margin: 0 0 10px; line-height: 1.35; }
+  .yx-guide-content p { font-size: 15px; color: #555; line-height: 1.6; margin: 0 0 18px; flex: 1; }
+  .yx-guide-link { font-size: 14px; font-weight: 700; color: #cc0000; display: inline-flex; align-items: center; gap: 6px; }
+  @media (max-width: 640px) {
+    .yx-guides-hero h1 { font-size: 30px; }
+    .yx-guides-grid { grid-template-columns: 1fr; }
+  }
 </style>
 
 <div class="yx-guides-wrap">
-  <nav class="yx-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> &raquo; <span>Selection Guides</span></nav>
+  <nav class="yx-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> &raquo; <span>Technical Guides</span></nav>
   <header class="yx-guides-hero">
     <h1>Electric Forklift &amp; Warehouse Equipment Guides</h1>
-    <p>Engineering selection guides and side-by-side comparisons for electric counterbalance forklifts, reach trucks, pallet stackers and container export procurement.</p>
+    <p>Practical engineering comparisons and buying checklists for electric counterbalance forklifts, reach trucks, pallet stackers and China export procurement.</p>
   </header>
 
   <div class="yx-guides-grid">
     
       <a class="yx-guide-card" href="/guides/electric-pallet-stacker-selection-guide/">
-        <div>
-          <div class="yx-guide-meta">Equipment Selection · 5 min read</div>
+        <div class="yx-guide-img-box">
+          <img src="/images/products/stacker-trucks/1.webp" alt="YanX electric pallet stacker for open and closed-bottom warehouse pallets" loading="lazy" decoding="async">
+        </div>
+        <div class="yx-guide-content">
+          <div class="yx-guide-meta-row">
+            <span class="yx-guide-tag">Equipment Selection</span>
+            <span class="yx-guide-time">5 min read</span>
+          </div>
           <h2>Electric Pallet Stacker Selection Guide</h2>
           <p>How to choose between walkie, compact, initial-lift, straddle, rough-terrain and semi-electric pallet stackers based on pallet type, lift height and floor conditions.</p>
+          <span class="yx-guide-link">Read Full Guide &rarr;</span>
         </div>
-        <span class="yx-guide-link">Read Guide &rarr;</span>
       </a>
     
       <a class="yx-guide-card" href="/guides/stand-on-reach-truck-vs-seated-reach-truck/">
-        <div>
-          <div class="yx-guide-meta">Warehouse Design · 6 min read</div>
+        <div class="yx-guide-img-box">
+          <img src="/images/applications/application-narrow-aisle.webp" alt="Narrow-aisle electric reach truck and VNA forklift warehouse racking" loading="lazy" decoding="async">
+        </div>
+        <div class="yx-guide-content">
+          <div class="yx-guide-meta-row">
+            <span class="yx-guide-tag">Warehouse Design</span>
+            <span class="yx-guide-time">6 min read</span>
+          </div>
           <h2>Stand-On vs. Seated Reach Truck &amp; VNA</h2>
           <p>Compare CQDS stand-on reach trucks, CQDZ seated reach trucks, CQD counterbalance reach and CQDZM20 VNA three-way forklifts by lift height, aisle width and shift pattern.</p>
+          <span class="yx-guide-link">Read Full Guide &rarr;</span>
         </div>
-        <span class="yx-guide-link">Read Guide &rarr;</span>
       </a>
     
       <a class="yx-guide-card" href="/guides/3-wheel-vs-4-wheel-electric-forklift/">
-        <div>
-          <div class="yx-guide-meta">Comparison Guide · 6 min read</div>
+        <div class="yx-guide-img-box">
+          <img src="/images/products/electric-forklifts/1.webp" alt="YanX CPD electric counterbalance forklift for warehouse pallet handling" loading="lazy" decoding="async">
+        </div>
+        <div class="yx-guide-content">
+          <div class="yx-guide-meta-row">
+            <span class="yx-guide-tag">Comparison Guide</span>
+            <span class="yx-guide-time">6 min read</span>
+          </div>
           <h2>3-Wheel vs. 4-Wheel Electric Forklift</h2>
           <p>Compare YanX CPD three-wheel (1.0–2.0 t) and four-wheel (1.5–3.0 t) electric counterbalance forklifts by turning radius, aisle width, battery voltage and floor conditions.</p>
+          <span class="yx-guide-link">Read Full Guide &rarr;</span>
         </div>
-        <span class="yx-guide-link">Read Guide &rarr;</span>
       </a>
     
       <a class="yx-guide-card" href="/guides/electric-forklift-export-buying-guide/">
-        <div>
-          <div class="yx-guide-meta">Export &amp; Procurement · 6 min read</div>
+        <div class="yx-guide-img-box">
+          <img src="/images/about-factory/about-us.webp" alt="YanX electric forklift manufacturing facility in Jiangsu, China for overseas export" loading="lazy" decoding="async">
+        </div>
+        <div class="yx-guide-content">
+          <div class="yx-guide-meta-row">
+            <span class="yx-guide-tag">Export &amp; Procurement</span>
+            <span class="yx-guide-time">6 min read</span>
+          </div>
           <h2>Importing Electric Forklifts from China</h2>
           <p>Practical B2B import guide for overseas distributors and fleet buyers sourcing electric forklifts from China: model codes, battery/charger matching, container loading and FOB/CIF terms.</p>
+          <span class="yx-guide-link">Read Full Guide &rarr;</span>
         </div>
-        <span class="yx-guide-link">Read Guide &rarr;</span>
       </a>
     
   </div>
