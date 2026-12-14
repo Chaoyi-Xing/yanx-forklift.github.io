@@ -1,33 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  
-  <url>
-    <loc>https://yanx-forklift.com/contact/</loc>
-    
-    <lastmod>2026-07-31</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://yanx-forklift.com/products/</loc>
-    
-    <lastmod>2026-07-31</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-
-  <url>
-    <loc>https://yanx-forklift.com/</loc>
-    <lastmod>2026-07-31</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>1.0</priority>
-  </url>
-
-  
-
-  
+  <url><loc>https://yanx-forklift.com/</loc></url>
+  <url><loc>https://yanx-forklift.com/products/</loc></url>
+  <url><loc>https://yanx-forklift.com/contact/</loc></url>
+  <url><loc>https://yanx-forklift.com/products/cpd-three-wheel-counterbalance-electric-forklift/</loc></url>
+  <url><loc>https://yanx-forklift.com/products/cpd-four-wheel-counterbalance-electric-forklift/</loc></url>
+  <url><loc>https://yanx-forklift.com/products/cpds-stand-on-counterbalance-electric-forklift/</loc></url>
+  <url><loc>https://yanx-forklift.com/products/cqdzm-seated-vna-three-way-electric-forklift/</loc></url>
+  <url><loc>https://yanx-forklift.com/products/cqds-stand-on-reach-truck/</loc></url>
+  <url><loc>https://yanx-forklift.com/products/cqdz-seated-reach-truck/</loc></url>
+  <url><loc>https://yanx-forklift.com/products/cqd-counterbalance-reach-truck/</loc></url>
+  <url><loc>https://yanx-forklift.com/products/cdda-double-lift-electric-stacker/</loc></url>
+  <url><loc>https://yanx-forklift.com/products/cdda-compact-electric-stacker/</loc></url>
+  <url><loc>https://yanx-forklift.com/products/cddb-walkie-electric-stacker/</loc></url>
+  <url><loc>https://yanx-forklift.com/products/cdd-straddle-electric-stacker/</loc></url>
+  <url><loc>https://yanx-forklift.com/products/cdd-rough-terrain-electric-stacker/</loc></url>
+  <url><loc>https://yanx-forklift.com/products/cds-semi-electric-straddle-stacker/</loc></url>
+  <url><loc>https://yanx-forklift.com/products/cds-semi-electric-pallet-stacker/</loc></url>
+  <url><loc>https://yanx-forklift.com/products/cdd-electric-pallet-rotator/</loc></url>
+  <url><loc>https://yanx-forklift.com/products/cbd-stand-on-electric-pallet-truck/</loc></url>
 </urlset>
